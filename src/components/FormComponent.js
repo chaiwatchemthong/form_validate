@@ -59,7 +59,7 @@ const FormComponent = ()=>{
                     <small style={{color:userNameColor}}>{errorUserName}</small>
                 </div>
                 <div className="form-control">
-                    <label>อีเมล</label>
+                    <label>อีเมลผู้ใช้</label>
                     <input type="text" value={email} onChange={(e)=>setEmail(e.target.value)} style={{borderColor:emailColor}}></input>
                     <small style={{color:emailColor}}>{errorEmail}</small>
                 </div>

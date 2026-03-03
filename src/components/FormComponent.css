@@ -30,7 +30,7 @@ body{
     padding-bottom: 20px;
 }
 
-.form-control label{
+.form-control label{ 
     display: block;
     margin-bottom: 5px
 }
